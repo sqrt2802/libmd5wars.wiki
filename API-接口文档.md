@@ -11,7 +11,7 @@
 ```
 
 `main.js` 对外暴露一个 class `Player` 用于存储号的属性，其类型结构可在 `main.js` 第 201 行处查看。\
-例如，初始化格式 `new Player("1",true)` 表示加载名字 `1` 并计算属性。如果在初始化时传入了 false，会生成一个具有字符串和 hashstr/hasharr，但面板数值和技能均为空白的号，需要自行填入数值（DIY）def后再进行战斗。\
+例如，初始化格式 `new Player("1",true)` 表示加载名字 `1` 并计算属性。如果在初始化时传入了 false，会生成一个具有字符串和 hashstr/hasharr，但面板数值和技能均为空白的号，需要自行填入数值（DIY）后再进行战斗。\
 `Player` 的 `mhp`、`atk`、`def`、`spd`、`acr`、`luk` 均为数字变量，分别代表 HP/攻/防/速/技/运 数值。\
 与技能相关的 8 个变量均以 c 开头，也是数字（注意不是布尔值），`cdef`、`cbit`、`cpos`、`cup`、`ccrs`、`ccnt`、`cang`、`cslp` 分别表示 防/狂/毒/垂/咒/绊/怒/晕。
 
